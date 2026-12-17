@@ -13,4 +13,4 @@ One question I keep coming back to is when software should ask for help. In a st
 - [Auralis](https://github.com/10969sosho/auralis) · Ferry bookings can stay open until a return sailing has enough seats.
 - [Indonesian claim verification](https://github.com/10969sosho/news) · A Python research prototype that finds sources for a claim and shows the evidence behind its assessment.
 
-I’m open to remote engineering roles and custom software projects.
+I’m open to remote engineering roles and custom software projects. [Portfolio and contact details](https://10969sosho.github.io/).
